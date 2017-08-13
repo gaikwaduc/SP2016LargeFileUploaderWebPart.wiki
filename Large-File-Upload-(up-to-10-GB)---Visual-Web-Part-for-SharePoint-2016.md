@@ -1,3 +1,5 @@
+![Visual WebPart for Large File Upload](https://github.com/gaikwaduc/SP2016LargeFileUploaderWebPart/blob/master/img/1.png)
+
 Existing version of SharePoint 2013 supports and allows to upload the files up to 2 GB. Now it is possible to upload larger files like more than 2 GB in SharePoint 2016. However, large file upload is not directly supported by OOTB, that we need to do some configuration on the farm. Let's, call it as **prerequisite configurations**. 
 
 This prerequisites are applicable to only SharePoint 2016 on premise farm. SharePoint online supports large file uploads by default so no need to do any changes in case of SharePoint online. In this blog, we have covered file upload with SharePoint Visual WebPart farm solution. In case of SharePoint online, provider hosted app model can be used. Let's have a look into high level information of the areas used for uploading large file.
@@ -33,6 +35,7 @@ Apart from above configuration, we need to configure maximum file size for a web
 6.	Set the property to the same number, or larger as the Maximum Workbook Size in Excel Services.
 7.	Click OK.
 
+![Web Application Configuration](https://github.com/gaikwaduc/SP2016LargeFileUploaderWebPart/blob/master/img/2.png)
  
 And also I would suggest to perform large file upload operation in the OOTB document library to make sure everything is in place.
 
@@ -54,7 +57,8 @@ If you have ADFS authentication then, in that case, you need to create client co
 [https://mikesmode.wordpress.com/2016/08/14/using-csom-with-saml-authentication-adfs/](https://mikesmode.wordpress.com/2016/08/14/using-csom-with-saml-authentication-adfs/)
 
 Please make sure that the token constants are modified according to your environment. 
- 
+
+![Token Constants](https://github.com/gaikwaduc/SP2016LargeFileUploaderWebPart/blob/master/img/3.png)
 
 In case you are not having ADFS configured, then you can use client context creation directly as suggested in below link.
 [https://msdn.microsoft.com/en-us/library/office/ee537538(v=office.14).aspx?cs-save-lang=1&cs-lang=csharp#code-snippet-1](https://msdn.microsoft.com/en-us/library/office/ee537538(v=office.14).aspx?cs-save-lang=1&cs-lang=csharp#code-snippet-1)
